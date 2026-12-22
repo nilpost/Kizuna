@@ -50,15 +50,15 @@ export default function Footer() {
           <div>
             <h4 className="font-semibold mb-4">Contact</h4>
             <ul className="space-y-2 text-gray-400">
-              <li>info@kizuna-realty.com</li>
-              <li>+81-3-1234-5678</li>
+              <li>info@kizuna.example (sample)</li>
+              <li>Sample phone number</li>
               <li>Tokyo, Japan</li>
             </ul>
           </div>
         </div>
         
         <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-          <p>&copy; 2024 Kizuna 絆. All rights reserved. | Privacy Policy | Terms of Service</p>
+          <p>Kizuna 絆 is a concept website, not a real company.</p>
         </div>
       </div>
     </footer>

@@ -14,6 +14,9 @@ import Footer from "@/components/footer";
 export default function Home() {
   return (
     <div className="min-h-screen bg-white">
+      <p role="note" className="bg-gray-900 text-white text-center text-sm px-4 py-2">
+        Concept website, not a real company. Reviews, properties and contact details are samples.
+      </p>
       <Navigation />
       <HeroSection />
       <KeyFeatures />

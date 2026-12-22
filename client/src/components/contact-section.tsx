@@ -35,25 +35,13 @@ export default function ContactSection() {
     },
   });
 
-  const onSubmit = (data: ContactFormData) => {
-    // Create mailto link with form data
-    const subject = encodeURIComponent(`Inquiry: ${data.interest}`);
-    const body = encodeURIComponent(
-      `Name: ${data.firstName} ${data.lastName}\n` +
-      `Email: ${data.email}\n` +
-      `Phone: ${data.phone || "Not provided"}\n` +
-      `Interest: ${data.interest}\n\n` +
-      `Message:\n${data.message}`
-    );
-    
-    const mailtoLink = `mailto:info@kizuna-realty.com?subject=${subject}&body=${body}`;
-    window.open(mailtoLink, '_blank');
-    
+  // Concept site: nobody receives inquiries, so nothing is sent or stored.
+  const onSubmit = () => {
     toast({
-      title: "Email Client Opened",
-      description: "Your email client has been opened with the inquiry details. Please send the email to complete your inquiry.",
+      title: "This is a demo form",
+      description: "Kizuna is a concept website. Your message was not sent or stored.",
     });
-    
+
     form.reset();
   };
 
@@ -177,7 +165,7 @@ export default function ContactSection() {
                   type="submit" 
                   className="w-full bg-primary text-white hover:bg-blue-800"
                 >
-                  Send Message via Email
+                  Try the Demo Form
                 </Button>
               </form>
             </Form>
@@ -192,8 +180,8 @@ export default function ContactSection() {
                     <Mail className="text-primary" size={20} />
                   </div>
                   <div>
-                    <p className="font-medium text-gray-900">info@kizuna-realty.com</p>
-                    <p className="text-sm text-gray-600">Email us anytime</p>
+                    <p className="font-medium text-gray-900">info@kizuna.example</p>
+                    <p className="text-sm text-gray-600">Sample address</p>
                   </div>
                 </div>
                 
@@ -202,7 +190,7 @@ export default function ContactSection() {
                     <Phone className="text-primary" size={20} />
                   </div>
                   <div>
-                    <p className="font-medium text-gray-900">+81-3-1234-5678</p>
+                    <p className="font-medium text-gray-900">Sample phone number</p>
                     <p className="text-sm text-gray-600">Mon-Fri 9AM-6PM JST</p>
                   </div>
                 </div>

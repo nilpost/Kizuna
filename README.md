@@ -6,19 +6,18 @@ A concept website for a real estate service that helps international students, e
 
 ![Kizuna home page](docs/screenshots/home.png)
 
-**Status:** design and front-end concept. Testimonials, partner names and contact details on the site are sample content.
+**Status:** design and front-end concept. Testimonials, partner names and contact details on the site are sample content, and a banner on the site says so.
 
 ## What it shows
 
 - A complete single-page marketing site: services, renovation, investment and contact sections.
-- A contact form validated in the browser that opens the visitor's email client, so no personal data is collected or stored.
+- A demo contact form with validation in the browser. It sends and stores nothing.
 - Fully static, type-checked and deployed by GitHub Actions on every push.
 
 ## Deployment
 
 This is a **client-only static site** (no backend) deployed to GitHub Pages
-behind a custom domain. The contact form opens the visitor's email client via
-a `mailto:` link.
+behind a custom domain.
 
 ### Automatic Deployment
 

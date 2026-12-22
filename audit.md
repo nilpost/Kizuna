@@ -14,4 +14,4 @@ Security expectations include no hidden collection of contact-form data, clear n
 
 # Security & Privacy Remediation Backlog
 
-The standard scan found no validated vulnerabilities or privacy issues in the reviewed current-tree scope. The site is static, the contact form prepares an encoded `mailto:` message locally, and there is no authentication, database, server API, telemetry pipeline, or sensitive storage boundary in the implementation.
+The standard scan found no validated vulnerabilities or privacy issues in the reviewed current-tree scope. The site is static, the contact form is a demo that sends and stores nothing, and there is no authentication, database, server API, telemetry pipeline, or sensitive storage boundary in the implementation.
