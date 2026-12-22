@@ -1,21 +1,20 @@
-# Kizuna 絆 - Real Estate Services in Japan
+# Kizuna 絆
 
-A modern, responsive website for a real estate business specializing in serving international business students, expats, foreign professionals, and property investors in Japan.
+A concept website for a real estate service that helps international students, expats and investors find and manage homes in Japan. *Kizuna* means a lasting bond.
 
-## 🏯 About Kizuna 絆
+**[See it live](https://kizuna.postiusgroup.com/)**
 
-Kizuna 絆 signifies not just 'bond' or 'connection,' but the deep, enduring relationships built over a lifetime in Japan—growing stronger through every chapter of life, from first arrivals to lifelong belonging.
+![Kizuna home page](docs/screenshots/home.png)
 
-## ✨ Features
+**Status:** design and front-end concept. Testimonials, partner names and contact details on the site are sample content.
 
-- **Modern Design**: Professional, minimalist interface with responsive layout
-- **Comprehensive Services**: Property management, relocation support, investment opportunities
-- **Integral Reforms**: Zero-energy homes, senior housing renovation, traditional Akia modernization
-- **Technology Integration**: AI-powered visualization, 360° virtual tours, 3D scanning
-- **Strategic Partnerships**: Terrace Co, Fast Approval Banking, Integral Reform
-- **University Partnerships**: Specialized programs for international business students
+## What it shows
 
-## 🚀 Deployment
+- A complete single-page marketing site: services, renovation, investment and contact sections.
+- A contact form validated in the browser that opens the visitor's email client, so no personal data is collected or stored.
+- Fully static, type-checked and deployed by GitHub Actions on every push.
+
+## Deployment
 
 This is a **client-only static site** (no backend) deployed to GitHub Pages
 behind a custom domain. The contact form opens the visitor's email client via
@@ -40,7 +39,7 @@ The domain is configured via the committed `client/public/CNAME` file
 To serve from a plain `github.io` project path instead, set `base` in
 `vite.config.ts` to `"/<repository-name>/"` and remove the `CNAME` file.
 
-## 🛠️ Development
+## Development
 
 ### Local Development
 
@@ -59,7 +58,7 @@ npm run dev
 npm run build
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 ├── client/                 # Frontend React application (SPA)
@@ -73,7 +72,7 @@ npm run build
 └── vite.config.ts         # Vite config
 ```
 
-## 🎨 Technologies
+## Technologies
 
 - **Frontend**: React 18, TypeScript, Vite
 - **Styling**: Tailwind CSS, Shadcn/ui
@@ -81,17 +80,6 @@ npm run build
 - **Icons**: Lucide React
 - **Deployment**: GitHub Pages, GitHub Actions
 
-## 📧 Contact
+## Licence
 
-For inquiries, the contact form will open your default email client with pre-filled details to send to:
-- Email: info@kizuna-realty.com
-- Phone: +81-3-1234-5678
-- Location: Tokyo, Japan
-
-## 📄 License
-
-MIT License - see LICENSE file for details
-
----
-
-Built with ❤️ for connecting international clients with exceptional real estate opportunities in Japan.
+MIT, as declared in `package.json`.
